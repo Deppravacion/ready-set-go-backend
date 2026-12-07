@@ -31,7 +31,7 @@
     "jsonwebtoken": "^9.0.2",
     "nodemon": "^2.0.21",
     "prisma": "^4.11.0",
-    "zod": "^3.21.4",
+    "zod": "^4.6.6",
     "zod-express-middleware": "^1.4.0"
   }
 }
